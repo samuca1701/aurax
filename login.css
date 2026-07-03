@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: #0a0a0a; /* Fundo preto idêntico ao site */
+    color: #ffffff;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: radial-gradient(circle at center, #1a1a1a 0%, #0a0a0a 100%);
+}
+
+
+.login-container {
+    background-color: #111111;
+    padding: 40px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    border: 1px solid #222;
+    text-align: center;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.logo-box {
+    background-color: #e52222; 
+    color: #fff;
+    font-weight: 900;
+    font-size: 20px;
+    padding: 4px 10px;
+    border-radius: 3px;
+}
+
+.logo-text {
+    font-weight: 900;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    color: #aaaaaa;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.login-form {
+    text-align: left;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #dddddd;
+    letter-spacing: 0.5px;
+}
+
+.password-label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 16px;
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #e52222;
+    background-color: #222;
+}
+
+
+a {
+    color: #e52222;
+    text-decoration: none;
+    font-size: 12px;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #ff4444;
+    text-decoration: underline;
+}
+
+.forgot-password {
+    font-weight: 400;
+    text-transform: none;
+}
+
+
+.btn-submit {
+    width: 100%;
+    padding: 15px;
+    background-color: #e52222;
+    color: white;
+    border: none;
+    border-radius: 25px; 
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    margin-top: 10px;
+}
+
+.btn-submit:hover {
+    background-color: #cc1b1b;
+}
+
+.btn-submit:active {
+    transform: scale(0.98);
+}
+
+
+.form-footer {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #aaaaaa;
+}
+
+.form-footer hr {
+    border: 0;
+    height: 1px;
+    background: #222;
+    margin: 20px 0;
+}
+
+.register-link {
+    font-weight: 700;
+}
+
+.back-to-store {
+    color: #888888;
+    font-size: 13px;
+}
+
+.back-to-store:hover {
+    color: #ffffff;
+}

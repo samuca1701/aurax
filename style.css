@@ -1,0 +1,105 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap');
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Hero */
+.hero-bg {
+background-image: 
+url('Basquete.jpg');
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+
+}
+
+.product-card {
+transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.product-card:hover {
+transform: translateY(-12px);
+box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.4);
+}
+
+/* Botões */
+.btn-primary {
+background-color: #dc2626;
+color: white;
+padding: 14px 32px;
+border-radius: 14px;
+font-weight: 700;
+transition: all 0.3s;
+}
+
+.btn-primary:hover {
+background-color: #b91c1c;
+transform: translateY(-2px);
+}
+
+.btn-secondary {
+border: 2px solid white;
+color: white;
+padding: 14px 32px;
+border-radius: 14px;
+font-weight: 700;
+transition: all 0.3s;
+}
+
+.btn-secondary:hover {
+background-color: white;
+color: black;
+}
+
+/* Cards de Features */
+.feature-card {
+background-color: #18181b;
+padding: 2.5rem;
+border-radius: 20px;
+text-align: center;
+transition: transform 0.3s;
+}
+
+.feature-card:hover {
+transform: translateY(-8px);
+}
+
+/* Avaliações */
+.testimonial {
+background-color: #27272a;
+padding: 2rem;
+border-radius: 20px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+.hero-bg h1 {
+font-size: 3.5rem;
+}
+
+.product-card img {
+height: 200px;
+}
+}
+
+/* Scroll suave */
+html {
+scroll-behavior: smooth;
+}
+
+/* Efeitos extras */
+.glow-red {
+text-shadow: 0 0 20px rgba(220, 38, 38, 0.5);
+}
+.primeirotexto{
+    left: 100px;
+}
+
